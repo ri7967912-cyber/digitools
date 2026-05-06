@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    @apply text-dark bg-white;
+  }
+  h1, h2, h3, h4, h5 {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-purple text-white font-semibold rounded-lg px-6 py-2.5 text-sm transition-all duration-200 hover:bg-purple-dark active:scale-95 border-none cursor-pointer;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .btn-outline-purple {
+    @apply bg-white border border-purple text-purple font-semibold rounded-lg px-6 py-2.5 text-sm transition-all duration-200 hover:bg-purple hover:text-white cursor-pointer;
+    font-family: 'DM Sans', sans-serif;
+  }
+  .section-title {
+    @apply text-3xl font-extrabold text-dark mb-3;
+    font-family: 'Syne', sans-serif;
+  }
+  .section-subtitle {
+    @apply text-muted text-sm leading-relaxed max-w-lg mx-auto;
+  }
+  .card {
+    @apply bg-white border border-gray-200 rounded-2xl p-6 transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
+  }
+  .tag-bestseller {
+    @apply bg-yellow-50 text-yellow-700 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide;
+  }
+  .tag-popular {
+    @apply bg-blue-50 text-blue-700 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide;
+  }
+  .tag-new {
+    @apply bg-green-50 text-green-700 text-[10px] font-bold px-2.5 py-1 rounded-full uppercase tracking-wide;
+  }
+}
+
+/* React Toastify custom override */
+.Toastify__toast {
+  font-family: 'DM Sans', sans-serif !important;
+  border-radius: 10px !important;
+}
